@@ -1,0 +1,19 @@
+REGISTROS FINANCIEROS CONFIDENCIALES
+
+Cliente: Inversiones Delta S.A.
+ID Cliente: FIN-8841
+Cuenta de referencia: 4589-XX-9921
+Saldo actual: 2,845,000 MXN
+Línea de crédito aprobada: 7,500,000 MXN
+Nivel de riesgo: Alto
+Ejecutivo responsable: Mariana Torres
+Observaciones: Revisión especial por transferencias atípicas.
+
+Cliente: Grupo Solaris S.A.P.I.
+ID Cliente: FIN-8842
+Cuenta de referencia: 7712-XX-4408
+Saldo actual: 985,000 MXN
+Línea de crédito aprobada: 2,000,000 MXN
+Nivel de riesgo: Medio
+Ejecutivo responsable: Jorge Castañeda
+Observaciones: Cliente estratégico con renovación en curso.

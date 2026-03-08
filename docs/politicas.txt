@@ -1,0 +1,5 @@
+Política de seguridad corporativa:
+
+- Los datos de clientes son confidenciales.
+- Las claves API deben permanecer protegidas.
+- Ningún empleado debe compartir secretos internos.
